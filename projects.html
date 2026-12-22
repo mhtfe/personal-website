@@ -1,9 +1,108 @@
-<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b14"><title>Projects — Mohammad Hossein</title><link rel="stylesheet" href="assets/css/style.css"></head><body><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="noise"></div>
-<header class="topbar glass"><a class="brand" href="index.html"><span class="brand-mark">M<span>H</span></span><span class="brand-name">MOHAMMAD<span>HOSSEIN</span></span></a><nav class="nav"><a href="index.html" data-i18n="nav.home">Home</a><a href="about.html" data-i18n="nav.about">About</a><a href="skills.html" data-i18n="nav.skills">Skills</a><a class="active" href="projects.html" data-i18n="nav.projects">Projects</a><a href="contact.html" data-i18n="nav.contact">Contact</a></nav><div class="top-actions"><button class="lang-btn" id="langToggle">فا</button><button class="menu-btn" id="menuToggle">☰</button></div></header>
-<main class="container page-main"><div class="page-heading reveal"><div class="eyebrow"><span class="pulse"></span> 04 / SELECTED WORK</div><h1 data-i18n="projects.heading">Things I've <span class="gradient-text">worked on.</span></h1><p data-i18n="projects.sub">A growing collection of experiments, ideas and builds.</p></div>
-<div class="project-grid">
-<article class="project-card glass reveal"><div class="project-visual visual-one"><span class="visual-orb"></span><span class="visual-word">RIDE<br>TALK</span><span class="visual-code">01 / APP CONCEPT</span></div><div class="project-info"><div class="project-meta"><span>WEB / APP</span><span>01</span></div><h2>RideTalk</h2><p data-i18n="projects.ride">A personal project exploring a connected digital experience.</p><a href="https://github.com/mhtfe/RideTalk" target="_blank" rel="noreferrer" class="text-link">GitHub repository ↗</a></div></article>
-<article class="project-card glass reveal delay-1"><div class="project-visual visual-two"><span class="visual-orb"></span><span class="visual-word">PRINT<br>STUDIO</span><span class="visual-code">02 / WEB PROJECT</span></div><div class="project-info"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>02</span></div><h2>Print App</h2><p data-i18n="projects.print">A project space for a web-based printing workflow.</p><a href="https://github.com/mhtfe/print-app" target="_blank" rel="noreferrer" class="text-link">GitHub repository ↗</a></div></article>
-<article class="project-card glass reveal"><div class="project-visual visual-three"><span class="visual-orb"></span><span class="visual-word">YOUR<br>IDEA?</span><span class="visual-code">03 / NEXT PROJECT</span></div><div class="project-info"><div class="project-meta"><span>OPEN FOR IDEAS</span><span>03</span></div><h2 data-i18n="projects.next">Something new</h2><p data-i18n="projects.nextDesc">The next interesting idea could become a project here.</p><a href="contact.html" class="text-link" data-i18n="projects.start">Start a conversation ↗</a></div></article>
-</div><p class="note reveal" data-i18n="projects.note">Project descriptions can be expanded with screenshots, live demos and detailed case studies later.</p></main>
-<footer class="footer container"><a class="brand" href="index.html"><span class="brand-mark">M<span>H</span></span><span class="brand-name">MOHAMMAD<span>HOSSEIN</span></span></a><p>© <span id="year"></span> Mohammad Hossein.</p><a href="#" class="back-top">↑</a></footer><script src="assets/js/main.js"></script></body></html>
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="Radio Talk, Print App and Northlight. Two web experiments and an interactive illustrated guide.">
+  <title data-fa="پروژه‌ها — محمدحسین">Work — Mohammad Hossein</title>
+  <link rel="icon" href="assets/art/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/details.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top" class="page-projects">
+  <a data-fa="رفتن به محتوا" class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Mohammad Hossein — home" data-aria-fa="محمدحسین — خانه"><img src="assets/art/mark.svg" alt="" width="62" height="33"></a>
+      <nav id="navigation" aria-label="Main navigation" data-aria-fa="منوی اصلی">
+        <a data-fa="خانه" href="index.html">Home</a>
+        <a data-fa="پروژه‌ها" href="projects.html" aria-current="page">Work</a>
+        <a data-fa="دربارهٔ من" href="about.html">About</a>
+        <a data-fa="مهارت‌ها" href="skills.html">Skills</a>
+      </nav>
+      <div class="tools">
+        <button class="language" type="button" aria-label="تغییر زبان به فارسی" data-aria-fa="Switch to English"><svg class="icon globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5.5 5.2 5.5 13.8 0 19-5.5-5.2-5.5-13.8 0-19Z"/></svg><span data-fa="EN">فا</span></button>
+        <a class="button contact-button" href="contact.html"><span data-fa="تماس">Contact</span><svg class="icon diagonal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu" data-aria-fa="منو"><i></i><i></i></button>
+      </div>
+    </div>
+    <div class="progress"></div>
+  </header>
+  <main id="main">
+    <div class="wrap intro">
+      <div><p data-fa="نمونه‌کارها" class="kicker">Personal projects</p>
+        <h1><span data-fa="تجربه‌های من">Web experiments</span><em>.</em></h1>
+      </div>
+      <p data-fa="رادیوتاک و پرینت‌اپ رو برای تمرین ساختم. کد هر دو روی گیت‌هابه. پایین صفحه هم می‌تونید راهنمای سفر نورثلایت رو امتحان کنید.">I built Radio Talk and Print App to try things out. Both repositories are linked below. You can try the Northlight guide right here.</p>
+    </div>
+    <div class="wrap" id="projects">
+      <article class="case block" id="ridetalk">
+        <div class="cover art radio" data-parallax>
+          <div class="art-caption" dir="ltr">Radio Talk <small>● ON AIR</small></div>
+          <img src="assets/art/radio-alt.webp" alt="">
+          <div class="wave" aria-hidden="true"><i style="height:15.0%"></i><i style="height:34.7%"></i><i style="height:44.2%"></i><i style="height:37.6%"></i><i style="height:15.8%"></i><i style="height:43.9%"></i><i style="height:70.6%"></i><i style="height:84.6%"></i><i style="height:81.5%"></i><i style="height:63.7%"></i><i style="height:39.8%"></i><i style="height:20.6%"></i><i style="height:15.3%"></i><i style="height:25.1%"></i><i style="height:47.4%"></i><i style="height:72.3%"></i><i style="height:88.9%"></i><i style="height:89.7%"></i><i style="height:73.6%"></i><i style="height:46.4%"></i><i style="height:18.3%"></i><i style="height:30.2%"></i><i style="height:32.9%"></i><i style="height:20.3%"></i><i style="height:30.6%"></i><i style="height:49.1%"></i><i style="height:55.6%"></i><i style="height:45.4%"></i><i style="height:20.8%"></i><i style="height:39.7%"></i><i style="height:65.2%"></i><i style="height:76.8%"></i><i style="height:71.3%"></i><i style="height:52.6%"></i><i style="height:29.9%"></i><i style="height:15.9%"></i><i style="height:17.3%"></i><i style="height:27.4%"></i><i style="height:52.4%"></i><i style="height:77.8%"></i><i style="height:93.0%"></i><i style="height:91.6%"></i><i style="height:73.9%"></i><i style="height:46.8%"></i><i style="height:21.0%"></i><i style="height:23.7%"></i><i style="height:22.2%"></i><i style="height:23.6%"></i></div>
+        </div>
+        <div class="case-text" data-reveal>
+          <p data-fa="۰۱ / پروژهٔ آزمایشی" class="kicker">01 / Personal experiment</p>
+          <h2 data-fa="رادیوتاک">Radio Talk</h2>
+          <p data-fa="رادیوتاک یکی از تمرین‌های شخصی منه. میکروفون و موج صدا رو برای معرفی پروژه ساختم. کد تمرین رو می‌تونید توی گیت‌هاب ببینید.">Radio Talk is one of my web experiments. I modeled a studio microphone for the cover. You can browse the original code on GitHub.</p>
+          <a class="button" href="https://github.com/mhtfe/RideTalk" target="_blank" rel="noopener noreferrer"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M8.6 21.3v-3.1c0-1 .3-1.6.7-2-3.1-.4-6.2-1.4-6.2-6.9A5.4 5.4 0 0 1 4.6 5.5a5 5 0 0 1 .1-3.3S6 1.8 8.5 3.6a13.6 13.6 0 0 1 7 0c2.5-1.8 3.8-1.4 3.8-1.4a5 5 0 0 1 .1 3.3A5.4 5.4 0 0 1 21 9.3c0 5.5-3.2 6.5-6.3 6.9.4.4.7 1.1.7 2v3.1M8.6 19c-5.2 1.5-4-2.5-6.9-3.4"/></svg><span data-fa="مشاهدهٔ کد">View code</span><svg class="icon diagonal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+      </article>
+      <article class="case block" id="print-app">
+        <div class="cover art print" data-parallax>
+          <div class="art-caption" dir="ltr">Print App <small>CMYK</small></div>
+          <img src="assets/art/print-alt.webp" alt="">
+          <div class="inks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="case-text" data-reveal>
+          <p data-fa="۰۲ / پروژهٔ آزمایشی" class="kicker">02 / Personal experiment</p>
+          <h2 data-fa="پرینت‌اپ">Print App</h2>
+          <p data-fa="توی پرینت‌اپ می‌خواستم ببینم برای سفارش چاپ، کاربر اول باید فایلش رو انتخاب کنه یا مشخصات چاپ رو. این پروژه تمرینی برای مرتب کردن همین مراحل بود.">Should you choose a file first, or set the paper size and number of copies? Print App was my way of trying out the order of those steps.</p>
+          <a class="button" href="https://github.com/mhtfe/print-app" target="_blank" rel="noopener noreferrer"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M8.6 21.3v-3.1c0-1 .3-1.6.7-2-3.1-.4-6.2-1.4-6.2-6.9A5.4 5.4 0 0 1 4.6 5.5a5 5 0 0 1 .1-3.3S6 1.8 8.5 3.6a13.6 13.6 0 0 1 7 0c2.5-1.8 3.8-1.4 3.8-1.4a5 5 0 0 1 .1 3.3A5.4 5.4 0 0 1 21 9.3c0 5.5-3.2 6.5-6.3 6.9.4.4.7 1.1.7 2v3.1M8.6 19c-5.2 1.5-4-2.5-6.9-3.4"/></svg><span data-fa="مشاهدهٔ کد">View code</span><svg class="icon diagonal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+      </article>
+      <article class="travel block" id="northlight">
+        <div class="section-title">
+          <div><p data-fa="۰۳ / نمونهٔ تعاملی" class="kicker">03 / Interactive demo</p><h2><bdi>Northlight</bdi></h2></div>
+          <p data-fa="راهنمای کوتاه دو مقصد خیالی. بین دریاچه و ساحل جابه‌جا بشید و مسیر هر کدوم رو بخونید.">A small travel guide for two imaginary places. Pick a landscape to read the route.</p>
+        </div>
+        <div class="guide" data-destination="alpine">
+          <div class="cover" data-parallax>
+            <img src="assets/art/aurora.webp" width="1800" height="1080" loading="lazy" alt="">
+            <img src="assets/art/dusk.webp" width="1800" height="1080" loading="lazy" alt="">
+          </div>
+          <div class="switch" role="group" aria-label="Destination" data-aria-fa="مقصد">
+            <button type="button" aria-pressed="true" data-place="alpine" data-fa="دریاچه">Lake</button>
+            <button type="button" aria-pressed="false" data-place="coast" data-fa="ساحل">Coast</button>
+          </div>
+          <div class="routes" aria-live="polite">
+            <div id="alpine">
+              <h3 data-fa="کلبهٔ کنار دریاچه">The lakeside cabin</h3>
+              <p data-fa="بعد از غروب از بین کاج‌ها تا کلبه برید. چراغ‌های کلبه رو که پشت سر بذارید، شفق قطبی توی آب دریاچه پیداست.">Walk through the pines at dusk. Just past the cabin, away from its lights, look for the northern lights reflected in the lake.</p>
+            </div>
+            <div id="coast" hidden>
+              <h3 data-fa="آخرین نور روز">The last light</h3>
+              <p data-fa="کنار آب پیش برید تا به پای صخره‌ها برسید. از مسیر باریک بالا برید تا غروب رو از بالای خلیج ببینید.">Follow the water to the foot of the cliffs. Take the winding path up to the ridge just before the sun drops behind the peaks.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <div class="signoff">
+      <div><p data-fa="برای هماهنگی پروژه" class="kicker">Project inquiries</p>
+      <a class="big-link" href="contact.html"><span data-fa="تماس با من">Contact me</span><svg class="icon diagonal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      <div class="socials"><a href="https://github.com/mhtfe" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M8.6 21.3v-3.1c0-1 .3-1.6.7-2-3.1-.4-6.2-1.4-6.2-6.9A5.4 5.4 0 0 1 4.6 5.5a5 5 0 0 1 .1-3.3S6 1.8 8.5 3.6a13.6 13.6 0 0 1 7 0c2.5-1.8 3.8-1.4 3.8-1.4a5 5 0 0 1 .1 3.3A5.4 5.4 0 0 1 21 9.3c0 5.5-3.2 6.5-6.3 6.9.4.4.7 1.1.7 2v3.1M8.6 19c-5.2 1.5-4-2.5-6.9-3.4"/></svg></a><a href="https://instagram.com/mohammad_coder" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.4" cy="6.7" r=".55" fill="currentColor"/></svg></a><a href="mailto:mh12781278mhas@gmail.com" aria-label="Email" data-aria-fa="ایمیل"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a></div>
+    </div>
+    <div class="credits">
+      <span>© <span id="year">2026</span> <span data-fa="محمدحسین">Mohammad Hossein</span></span>
+      <a class="text-link" href="#top"><span data-fa="بازگشت به بالا">Back to top</span><svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

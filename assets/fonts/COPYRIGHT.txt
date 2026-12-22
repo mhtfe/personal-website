@@ -1,0 +1,7 @@
+Inter
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+Noto Sans Arabic
+Copyright 2018 The Noto Project Authors (github.com/googlei18n/noto-fonts)
+
+Both fonts are distributed under the SIL Open Font License 1.1. See OFL-1.1.txt.
